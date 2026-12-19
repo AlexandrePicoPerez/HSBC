@@ -2,7 +2,7 @@
 
 Simulador interno de servicios bancarios de un ERP en una aplicación web multipágina para una experiencia de banca privada, inversión y gestión patrimonial.
 
-Este proyecto se usa como base de datos y contenido de fondo del proyecto ERP (https://github.com/AlejandroPico/ERP)
+Este proyecto se usa como base de datos y contenido de fondo del proyecto ERP
 
 ## Áreas
 
@@ -18,7 +18,7 @@ Este proyecto se usa como base de datos y contenido de fondo del proyecto ERP (h
 
 ### Instalación en Android
 
-Abra `https://alejandropico.github.io/Inversor/` en Chrome y seleccione **Instalar aplicación**. Se abrirá como ventana independiente. El service worker conserva localmente las páginas y recursos estáticos del simulador para volver a consultarlos sin conexión. La instalación precisa HTTPS o localhost; al abrir archivos `file://` no se activa.
+Abra `https://alexandrepicoperez.github.io/HSBC/` en Chrome y seleccione **Instalar aplicación**. Se abrirá como ventana independiente. El service worker conserva localmente las páginas y recursos estáticos del simulador para volver a consultarlos sin conexión. La instalación precisa HTTPS o localhost; al abrir archivos `file://` no se activa.
 
 No requiere compilación ni dependencias. Abra `index.html` o publique la raíz mediante GitHub Pages.
 
